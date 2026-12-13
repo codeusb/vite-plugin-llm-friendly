@@ -1,0 +1,8 @@
+# vite-plugin-llm-friendly
+
+> Make your Vite site LLM-friendly with Markdown content negotiation and llms.txt support.
+
+## Docs
+
+- [Overview & Quick Start](/about.md): Installation, Vite configuration, and verification commands.
+- [GitHub Repository](https://github.com/codeusb/vite-plugin-llm-friendly): Source code, tests, and issues.
