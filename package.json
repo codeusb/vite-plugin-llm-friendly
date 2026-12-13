@@ -21,7 +21,9 @@
     "dev": "tsup --watch",
     "build": "tsup",
     "test": "pnpm run build && node --test tests/*.test.cjs",
-    "prepublishOnly": "npm run build"
+    "prepublishOnly": "npm run build",
+    "web:dev": "pnpm --filter @vite-plugin-llm-friendly/web dev",
+    "web:build": "pnpm --filter @vite-plugin-llm-friendly/web build"
   },
   "keywords": [
     "vite",
