@@ -1,11 +1,13 @@
 :root {
-  color-scheme: dark;
-  --bg: #0c0e14;
-  --surface: #141822;
-  --text: #e8ecf4;
-  --muted: #9aa4b8;
-  --line: #232938;
-  --accent: #6ea8fe;
+  color-scheme: light;
+  --bg: #f6f7fb;
+  --surface: #ffffff;
+  --code-bg: #f1f4f9;
+  --text: #111827;
+  --muted: #525d73;
+  --line: #e2e6f0;
+  --accent: #0f62fe;
+  --accent-hover: #0047cc;
 }
 
 * {
@@ -33,7 +35,7 @@ code {
   position: sticky;
   top: 0;
   z-index: 10;
-  background: rgba(12, 14, 20, 0.85);
+  background: rgba(246, 247, 251, 0.85);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--line);
 }
@@ -50,7 +52,7 @@ code {
 
 .brand {
   font-weight: 700;
-  font-size: 15px;
+  font-size: 16px;
 }
 
 .nav__links {
@@ -84,7 +86,7 @@ main {
   display: inline-block;
   padding: 4px 12px;
   border-radius: 999px;
-  background: rgba(110, 168, 254, 0.14);
+  background: #e8f0ff;
   color: var(--accent);
   font-size: 13px;
   font-weight: 600;
@@ -96,6 +98,7 @@ main {
   max-width: 700px;
   font-size: clamp(28px, 4vw, 40px);
   line-height: 1.25;
+  letter-spacing: -0.02em;
 }
 
 .hero__sub {
@@ -114,6 +117,7 @@ main {
   background: var(--surface);
   border: 1px solid var(--line);
   font-size: 14px;
+  box-shadow: 0 4px 14px rgba(17, 24, 39, 0.04);
 }
 
 .install-bar button {
@@ -121,9 +125,14 @@ main {
   border: 0;
   border-radius: 6px;
   background: var(--accent);
-  color: #0b1220;
+  color: #fff;
   font-weight: 600;
   cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.install-bar button:hover {
+  background: var(--accent-hover);
 }
 
 .features {
@@ -152,12 +161,19 @@ main {
   color: var(--muted);
 }
 
+#demo,
+#quickstart,
+#options {
+  scroll-margin-top: 76px;
+}
+
 .panel {
   background: var(--surface);
   border: 1px solid var(--line);
   border-radius: 14px;
   padding: 22px 24px;
   margin-bottom: 24px;
+  box-shadow: 0 6px 20px rgba(17, 24, 39, 0.04);
 }
 
 .panel h2 {
@@ -186,8 +202,8 @@ main {
 
 .tabs {
   display: inline-flex;
-  gap: 6px;
-  background: var(--bg);
+  gap: 4px;
+  background: var(--code-bg);
   padding: 4px;
   border-radius: 8px;
   border: 1px solid var(--line);
@@ -200,21 +216,24 @@ main {
   padding: 6px 12px;
   border-radius: 6px;
   font-size: 13px;
+  font-weight: 500;
   cursor: pointer;
 }
 
 .tab--active {
-  background: var(--accent);
-  color: #0b1220;
+  background: var(--surface);
+  color: var(--accent);
   font-weight: 600;
+  box-shadow: 0 1px 3px rgba(17, 24, 39, 0.08);
 }
 
 .code-block {
   margin: 0;
   padding: 16px;
   border-radius: 10px;
-  background: var(--bg);
+  background: var(--code-bg);
   border: 1px solid var(--line);
+  color: var(--text);
   overflow-x: auto;
   font-size: 13.5px;
   line-height: 1.55;
